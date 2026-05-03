@@ -1,0 +1,28 @@
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+  $to = "calmwatersswim@gmail.com";
+  $subject = "New Calm Waters Waiver Form Submission";
+
+  $parent = strip_tags($_POST["parent_name"]);
+  $email = strip_tags($_POST["email"]);
+  $children = strip_tags($_POST["children"]);
+  $emergency = strip_tags($_POST["emergency"]);
+  $comments = strip_tags($_POST["comments"]);
+
+  $message = "
+  Parent Name: $parent
+  Email: $email
+  Children's Names: $children
+  Emergency Contact: $emergency
+  Comments: $comments
+  ";
+
+  $headers = "From: $email\r\nReply-To: $email\r\n";
+
+  if (mail($to, $subject, $message, $headers)) {
+    echo "<h2>Thank you! Your waiver has been submitted successfully.</h2>";
+  } else {
+    echo "<h2>Sorry, something went wrong sending your form. Please email us directly at calmwatersswim@gmail.com.</h2>";
+  }
+}
+?>

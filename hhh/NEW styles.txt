@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f8fcff;
+  scroll-behavior: smooth;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  z-index: 1000;
+  border-bottom: 2px solid #eee;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  padding: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #012a68;
+  font-weight: 600;
+}
+
+nav a.active,
+nav a:hover {
+  color: #ff5f6d;
+}
+
+section {
+  padding: 100px 20px 60px 20px;
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #012a68;
+}
+
+.logo {
+  width: 260px;
+}
+
+.logo-small {
+  width: 200px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin: 8px;
+  padding: 12px 28px;
+  border-radius: 20px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.red { background: #f96b6b; }
+.yellow { background: #ffc931; color: #012a68; }
+.blue { background: #012a68; }
+.lightblue { background: #49b8ff; }
+.navy { background: #094074; }
+
+.coach, .policy {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin: 14px 0;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.coach img { width: 120px; border-radius: 10px; }
+
+.info-photo {
+  width: 80%;
+  border-radius: 12px;
+  margin: 10px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background: #012a68;
+  color: white;
+}
+
+.waiver-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.waiver-form input, .waiver-form textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+}

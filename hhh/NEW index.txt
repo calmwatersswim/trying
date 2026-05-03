@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calm Waters Swim School</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <ul>
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#book">Book Now</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#coaches">Meet the Coaches</a></li>
+      <li><a href="#info">Information</a></li>
+      <li><a href="#policies">Policies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="hero">
+    <img src="logo.png" alt="Calm Waters Swim School Logo" class="logo" />
+    <h1>Confidence‑building swim lessons for children and adults<br>in a calm, supportive environment.</h1>
+
+    <div class="hero-buttons">
+      <a href="#book" class="btn red">Book Now</a>
+      <a href="#about" class="btn blue">About Us</a>
+      <a href="#coaches" class="btn yellow">Meet the Coaches</a>
+      <a href="#info" class="btn lightblue">Information</a>
+      <a href="#policies" class="btn navy">Policies</a>
+    </div>
+    <p class="footer-tag">We can’t wait to see you in the water! ❤️</p>
+  </section>
+
+  <!-- Book -->
+  <section id="book">
+    <img src="logo.png" alt="Calm Waters Logo" class="logo-small" />
+    <h2>Book Your Lesson</h2>
+    <p>We’re excited to help you or your swimmer build confidence, learn essential skills, and have fun in the water!</p>
+
+    <a href="#" class="btn red">Book Now (Link coming soon)</a>
+    
+    <h3>Waiver Form</h3>
+    <p>Please complete one waiver per family before your first lesson.</p>
+
+    <form action="send_email.php" method="POST" class="waiver-form">
+      <label>Parent Name:</label>
+      <input type="text" name="parent_name" required>
+
+      <label>Email Address:</label>
+      <input type="email" name="email" required>
+
+      <label>Children's Names:</label>
+      <textarea name="children" rows="2" required></textarea>
+
+      <label>Emergency Contact Name & Phone:</label>
+      <textarea name="emergency" rows="2" required></textarea>
+
+      <label>Comments / Special Considerations:</label>
+      <textarea name="comments" rows="3"></textarea>
+
+      <button type="submit" class="btn yellow">Submit Waiver</button>
+    </form>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <img src="logo.png" alt="Calm Waters Logo" class="logo-small" />
+    <h2>About Us</h2>
+    <div class="about-content">
+      <img src="amanda.jpg" alt="Coach Amanda" class="coach-photo"/>
+      <div>
+        <h3>Hi, I'm Amanda (Coach Panda)</h3>
+        <p>Owner of Calm Waters Swim School — rooted in experience, driven by heart, focused on your child.</p>
+        <p>I’ve been teaching swim lessons for over 25 years, beginning at just 12 years old, and I’m passionate about helping children feel safe, supported, and confident in the water.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coaches -->
+  <section id="coaches">
+    <img src="logo.png" alt="Calm Waters Logo" class="logo-small" />
+    <h2>Meet the Coaches</h2>
+
+    <div class="coach">
+      <img src="amanda.jpg" alt="Coach Amanda" />
+      <div><h3>Coach Amanda</h3>
+      <p>Owner and lead instructor with over 25 years of teaching experience dedicated to safe, supportive learning for every child.</p></div>
+    </div>
+
+    <div class="coach">
+      <img src="kristina.jpg" alt="Coach Kristina" />
+      <div><h3>Coach Kristina</h3>
+      <p>Brings a passion for teaching and a strong background in child development and education, helping swimmers build safety and confidence.</p></div>
+    </div>
+
+    <div class="coach">
+      <img src="joshua.jpg" alt="Coach Joshua" />
+      <div><h3>Coach Joshua</h3>
+      <p>A high school sophomore who loves helping kids feel safe and confident in the water. Focused on strong fundamentals and supportive encouragement.</p></div>
+    </div>
+
+    <div class="coach">
+      <img src="jaron.jpg" alt="Coach Jaron" />
+      <div><h3>Coach Jaron</h3>
+      <p>A dedicated student‑athlete and swim instructor passionate about sharing the joy and safety of swimming with younger swimmers.</p></div>
+    </div>
+  </section>
+
+  <!-- Information -->
+  <section id="info">
+    <img src="logo.png" alt="Calm Waters Logo" class="logo-small" />
+    <h2>Information</h2>
+
+    <h3>Parking</h3>
+    <img src="court.jpg" alt="Parking map" class="info-photo" />
+    <p>Please park in the labeled spots 1, 2, and 3 in front of the house. Please do not block driveways or park in the driveway.</p>
+
+    <h3>What to Bring</h3>
+    <ul>
+      <li>Apply sunscreen 20 minutes before lesson</li>
+      <li>Towel</li>
+      <li>Goggles (keep tucked away at first to build confidence)</li>
+      <li>Water-friendly toy for younger swimmers (optional)</li>
+    </ul>
+  </section>
+
+  <!-- Policies -->
+  <section id="policies">
+    <img src="logo.png" alt="Calm Waters Logo" class="logo-small" />
+    <h2>Policies</h2>
+
+    <div class="policy">
+      <h3>Payment</h3>
+      <p>Spots are reserved with a 50% deposit. The balance is due on the first day of class.</p>
+    </div>
+
+    <div class="policy">
+      <h3>Waiver</h3>
+      <p>A waiver must be on file prior to the first lesson. If not, one must be completed before starting.</p>
+    </div>
+
+    <div class="policy">
+      <h3>Weather</h3>
+      <p>If weather prevents lessons, a make‑up can be scheduled within one month.</p>
+    </div>
+
+    <div class="policy">
+      <h3>Make‑Ups</h3>
+      <p>Missed lessons can be rescheduled individually; no-shows cannot be made up.</p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <img src="logo.png" alt="Calm Waters Logo" class="logo-small" />
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:calmwatersswim@gmail.com">calmwatersswim@gmail.com</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Calm Waters Swim School</p>
+  </footer>
+
+</body>
+</html>
